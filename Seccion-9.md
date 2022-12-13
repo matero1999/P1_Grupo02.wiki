@@ -1,7 +1,7 @@
 | testLoginCorrecto()| TestCase 09|
 | --- | --- |
 | Descripción | En este test realizamos el proceso de login correctamente |
-| Link | [www.upo.es](www.upo.es) |
+| Link | [www.upo.es](https://www.upo.es) |
 | Pasos | 1. Nos vamos a la web de la upo. <br> 2. Clicamos en el botón donde pone Acceso personalizado. <br> 3. Realizamos el login de un usuario (Este paso se realiza parando el hilo de ejecución para simular el login de un usuario, para que así no tengamos que poner nuestras credenciales de alumno y queden registradas.) |
 
 | testEscucharConoceLaUpo()| TestCase 10|
