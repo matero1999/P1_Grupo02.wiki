@@ -7,5 +7,5 @@
 | testEscucharConoceLaUpo()| TestCase 10|
 | --- | --- |
 | Descripción | En este test realizamos el proceso de login correctamente |
-| Link | [www.upo.es](www.upo.es) |
+| Link | [www.upo.es](https://www.upo.es) |
 | Pasos | 1. Nos vamos a la web de la upo. <br> 2. Clicamos en el botón, situado en el footer, donde pone Conoce la UPO. <br> 3.Clicamos en el botón donde pone Escuchar. |
